@@ -1,0 +1,20 @@
+task_id,task_name,section_id,section_name
+TASK-001,New application submission,SEC-001,Applications & Intake
+TASK-002,Application renewal submission,SEC-001,Applications & Intake
+TASK-003,Primary document verification,SEC-002,Verification & Compliance
+TASK-004,Background and eligibility checks,SEC-002,Verification & Compliance
+TASK-005,External agency data cross-check,SEC-002,Verification & Compliance
+TASK-006,Risk flags and manual review,SEC-002,Verification & Compliance
+TASK-007,Photo capture and validation,SEC-003,Biometrics & Identity
+TASK-008,Fingerprint capture and validation,SEC-003,Biometrics & Identity
+TASK-009,Biometric quality assurance,SEC-003,Biometrics & Identity
+TASK-010,Record approval and issuance,SEC-004,Issuance & Delivery
+TASK-011,Card/passport personalization,SEC-004,Issuance & Delivery
+TASK-012,Printing and quality check,SEC-004,Issuance & Delivery
+TASK-013,Data correction and re-issue,SEC-005,Corrections & Special Cases
+TASK-014,Lost/stolen report and re-issue,SEC-005,Corrections & Special Cases
+TASK-015,Urgent/priority processing,SEC-005,Corrections & Special Cases
+TASK-016,Front-desk inquiry resolution,SEC-006,Customer Support & Escalations
+TASK-017,Appointment scheduling and confirmation,SEC-006,Customer Support & Escalations
+TASK-018,Dispatch and delivery handover,SEC-006,Customer Support & Escalations
+TASK-019,Supervisor escalation and closure,SEC-006,Customer Support & Escalations
